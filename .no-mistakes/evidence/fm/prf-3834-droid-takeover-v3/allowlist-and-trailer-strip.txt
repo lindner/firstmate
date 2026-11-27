@@ -1,0 +1,34 @@
+$ FM_SUPERVISION_ACTOR=branch FM_SUPERVISION_PRIMARY_HARNESS=droid bin/fm-harness.sh   # this branch
+droid
+exit=0
+$ same, base a5225cfa
+/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/base-harness.sh: line 79: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/fm-cursor-lib.sh: No such file or directory
+/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/base-harness.sh: line 81: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/fm-gemini-lib.sh: No such file or directory
+/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/base-harness.sh: line 83: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/fm-hermes-process-lib.sh: No such file or directory
+/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/base-harness.sh: line 85: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/tmp.chbN1J51yt/fm-omp-process-lib.sh: No such file or directory
+error: FM_SUPERVISION_PRIMARY_HARNESS='droid' names no known harness; refusing to resolve the supervision branch's harness
+exit=2
+$ adversarial: FM_SUPERVISION_PRIMARY_HARNESS=droidx (unknown) on this branch
+error: FM_SUPERVISION_PRIMARY_HARNESS='droidx' names no known harness; refusing to resolve the supervision branch's harness
+exit=2
+
+--- input commit message
+feat: x
+
+body
+
+Co-authored-by: factory-droid[bot] <138933559+factory-droid[bot]@users.noreply.github.com>
+Co-authored-by: Real Person <real@example.com>
+--- after this branch's stripper (exit=0)
+feat: x
+
+body
+
+Co-authored-by: Real Person <real@example.com>
+--- after base stripper (exit=0)
+feat: x
+
+body
+
+Co-authored-by: factory-droid[bot] <138933559+factory-droid[bot]@users.noreply.github.com>
+Co-authored-by: Real Person <real@example.com>

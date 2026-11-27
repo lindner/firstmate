@@ -1,0 +1,4 @@
+Droid 1.21.1 live spawn: trust cleared; effective_model=claude-opus-5-5; runtime model override absent
+ok - Droid live spawn: fresh-worktree folder trust is answered and the default model is observed
+not ok - live spawn did not reconcile runtime native ID (expected 'gpt-6.1-sol', got 'gpt-6.2-sol')
+exit=1

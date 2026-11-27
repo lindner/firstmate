@@ -1,0 +1,11 @@
+### Remote Droid secondmate spawn (registry route host: remote-mac), FM_SSH_BIN = counting shim
+$ fm-spawn.sh ios --secondmate --harness droid
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-lab.6m8z72/fleet
+error: unverified remote secondmate harness: droid
+exit=1
+ssh calls made: 0
+$ control: same route with --harness claude
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-lab.6m8z72/fleet
+error: remote secondmate ios readiness could not be confirmed; preserved route remote-mac:/srv/fm-home
+exit=255
+ssh calls made after claude control: 1

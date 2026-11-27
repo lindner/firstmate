@@ -1,0 +1,33 @@
+ok - Droid 1.21.1 independent working signals match the scoped busy guard
+ok - Droid 1.21.1 trusted worktree brief runs, exact ancestry detects Droid, and Stop fires
+ok - Droid 1.21.1 idle composer permits delivery
+ok - Droid 1.21.1 process-local dynamic effort and requested model apply in native settings
+ok - Droid 1.21.1 single Escape interrupts a running turn
+ok - Droid 1.21.1 /quit exits the agent
+DROID_LIVE_RESULT version=1.21.1 detection=pass launch=pass busy=pass stop=pass composer=pass profile=pass interrupt=pass exit=pass
+ok - Droid 1.21.1 exact-worktree trust is retired after exit
+spawned droid-recovery-31672 harness=droid kind=scout window=firstmate:fm-droid-recovery-31672 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  watcher supervision needs Stop-owned automatic recovery; inspect the hook registration and startup status before ending the turn.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+relaunched droid-recovery-31672 harness=droid from=droid model=default effort=dynamic backend=tmux endpoint=firstmate:fm-droid-recovery-31672 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project
+ok - Droid 1.21.1 replacement SessionStart confirms its current launch generation
+stopped droid-recovery-31672 harness=droid backend=tmux endpoint=firstmate:fm-droid-recovery-31672 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project
+complete: droid-recovery-31672 captain-call inventory reviewed
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+teardown: reaping leaked worktree process(es) for droid-recovery-31672: 40200
+teardown: force-killing leaked worktree process(es) for droid-recovery-31672: 40200
+🌳 Worktree returned to pool.
+teardown droid-recovery-31672 complete (window firstmate:fm-droid-recovery-31672, worktree /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project)
+Backlog: droid-recovery-31672 just finished (config/backlog-backend selects manual editing). Update /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/fleet/data/backlog.md - move droid-recovery-31672 to Done, keep Done to the 10 most recent, then re-scan Queued and dispatch only work whose blockers are gone and date is due.
+ok - Droid 1.21.1 public scout relaunch completes a replacement turn with dynamic effort
+warning: /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/fleet/data/droid-fish-31672/launch-brief.md records no ship branch; defaulting to legacy branch fm/droid-fish-31672
+warning: /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/fleet/data/droid-fish-31672/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned droid-fish-31672 harness=droid kind=ship mode=no-mistakes yolo=off window=firstmate:fm-droid-fish-31672 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project
+DROID_FISH_IDLE command=fish cursor=42
+stopped droid-fish-31672 harness=droid backend=tmux endpoint=firstmate:fm-droid-fish-31672 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.2dTM41/pool/.treehouse/project-7c3f87/1/project
+ok - Droid 1.21.1 public Fish-backed ship exit preserves drafts and stops the idle agent

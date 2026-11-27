@@ -1,0 +1,4 @@
+Droid scout worker pid=162: droid --settings /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-signals.E4ig5A/fleet/state/droid-recovery-87406.droid-set
+  CLAUDECODE in worker env: 0
+Parent pid=98868: /opt/homebrew/bin/bash -i -l
+  CLAUDECODE in parent (pane shell) env: CLAUDECODE=1

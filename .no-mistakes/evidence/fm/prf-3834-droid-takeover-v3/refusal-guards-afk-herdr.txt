@@ -1,0 +1,4 @@
+### Away-daemon launch, Droid primary on Herdr
+$ FM_SUPERVISION_PRIMARY_HARNESS=droid FM_SUPERVISOR_BACKEND=herdr fm-afk-launch.sh start
+fm-afk-launch: away-daemon escalation delivery for a droid primary on herdr is not yet live-verified; use tmux or run attended supervision
+exit=1
