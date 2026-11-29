@@ -1,0 +1,11 @@
+parent env: CLAUDECODE=1
+lab tmux global env: CLAUDECODE=1
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-cc-probe.jOr4CT/fleet
+spawned droid-cc-63648 harness=droid kind=scout window=firstmate:fm-droid-cc-63648 worktree=/private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-cc-probe.jOr4CT/pool/.treehouse/project-e910f9/1/project
+droid pid: 66463
+droid process env: CLAUDECODE absent
+Execute tool child reported: CLAUDECODE=<unset>
+RESULT pass
+rm: /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-cc-probe.jOr4CT/fleet/state: Directory not empty
+rm: /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-cc-probe.jOr4CT/fleet: Directory not empty
+rm: /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-cc-probe.jOr4CT: Directory not empty

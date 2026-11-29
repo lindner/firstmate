@@ -1,0 +1,231 @@
+FM_TEST_BEGIN 2026-11-29T18:56:13Z tests/fm-droid-harness.test.sh family=pure-contract-unit expected_gate_skip=none
+ok - Droid control supports crews, scouts, and secondmates and retires task settings and accounting
+ok - Droid process identity is anchored to the executable name
+ok - Droid independent busy signals and idle are adapter-scoped, including cmux
+ok - Droid capture failure remains unknown and unverified prefixes are refused
+ok - Droid elapsed-time footer preserves box delivery without hiding shell or activity
+ok - Droid parked cursor and mid-turn submit use foreground process identity without relaxing guards
+ok - Droid runtime model observation retries past short metadata lock contention
+ok - Herdr away-daemon launch fails closed for a Droid primary until live-verified
+ok - Droid trust is exact-worktree scoped, idempotent, and preserves user settings
+ok - Droid trust cleanup removes only task paths and is idempotent
+ok - Droid trusts only the exact safely seeded secondmate home and retires its receipt
+ok - Droid primary identity is exact and excludes unrelated executables and directories
+ok - Droid receipts roll back only unchanged newly acquired grants
+ok - Droid cleanup transfers to a non-Droid successor and retires aliases after worktree removal
+ok - Droid concurrent settings transactions serialize across symlinked stores
+FM_TEST_END 2026-11-29T18:56:33Z tests/fm-droid-harness.test.sh exit=0 duration_ms=20130 gate_skip=false
+FM_TEST_BEGIN 2026-11-29T18:56:33Z tests/fm-busy-adapter-wiring.test.sh family=standalone expected_gate_skip=none
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state/sm-raw-omp.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-omp: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state/stream-pi.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled/home: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-disabled: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state/sm-raw-pi.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state/sm-raw-over-armed.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-over-armed: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state/stream-pi.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero/home: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/stream-zero: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state/sm-claude-old.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-old: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state/sm-claude.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state/sm-raw-pi-signed.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-pi-signed: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state/sm-claude-guard.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-guard: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state/sm-claude-local.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-claude-local: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-rebase: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-auto-gc: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-merge-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/post-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/sendemail-validate: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/applypatch-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/prepare-commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/post-checkout: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/post-applypatch: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/post-rewrite: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/commit-msg: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-push: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/post-merge: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks/pre-commit: Permission denied
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state/sm-raw-claude.git-hooks: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary/state: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude/primary: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC/sm-raw-claude: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp/fm-busy-adapter-wiring.AtsmhC: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2/tmp: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A/w2: Directory not empty
+rm: /var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T//fm-test-run.ylVe4A: Directory not empty

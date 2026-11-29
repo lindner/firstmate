@@ -1,0 +1,21 @@
+$ cat msg (before)
+feat: x
+
+body
+
+Co-authored-by: factory-droid[bot] <138933559+factory-droid[bot]@users.noreply.github.com>
+Co-authored-by: Jane Dev <jane@example.com>
+$ bin/fm-git-strip-ai-trailers.sh msg; cat msg (after)
+rc=0
+feat: x
+
+body
+
+Co-authored-by: Jane Dev <jane@example.com>
+
+$ FM_SUPERVISION_ACTOR=branch FM_SUPERVISION_PRIMARY_HARNESS=droid bin/fm-harness.sh
+droid
+rc=0
+$ FM_SUPERVISION_ACTOR=branch FM_SUPERVISION_PRIMARY_HARNESS=droidx bin/fm-harness.sh
+error: FM_SUPERVISION_PRIMARY_HARNESS='droidx' names no known harness; refusing to resolve the supervision branch's harness
+rc=2

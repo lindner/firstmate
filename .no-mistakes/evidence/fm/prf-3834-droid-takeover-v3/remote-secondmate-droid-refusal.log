@@ -1,0 +1,7 @@
+$ FM_HOME=<seeded secondmate home> bin/fm-remote-secondmate-control.sh launch sm1 droid - - tmux
+error: unverified remote secondmate harness: droid
+rc=1
+$ ... relaunch sm1 droid - -
+error: unverified remote secondmate harness: droid
+rc=1
+files created under home state: 0
