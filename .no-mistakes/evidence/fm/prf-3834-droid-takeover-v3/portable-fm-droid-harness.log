@@ -1,0 +1,16 @@
+ok - Droid control supports crews, scouts, and secondmates and retires task settings and accounting
+ok - Droid process identity is anchored to the executable name
+ok - Droid independent busy signals and idle are adapter-scoped, including cmux
+ok - Droid capture failure remains unknown and unverified prefixes are refused
+ok - Droid elapsed-time footer preserves box delivery without hiding shell or activity
+ok - Droid parked cursor and mid-turn submit use foreground process identity without relaxing guards
+ok - Droid runtime model observation retries past short metadata lock contention
+ok - Herdr away-daemon launch fails closed for a Droid primary until live-verified
+ok - Herdr away delivery fails closed for a Droid primary on the native entries too
+ok - Droid trust is exact-worktree scoped, idempotent, and preserves user settings
+ok - Droid trust cleanup removes only task paths and is idempotent
+ok - Droid trusts only the exact safely seeded secondmate home and retires its receipt
+ok - Droid primary identity is exact and excludes unrelated executables and directories
+ok - Droid receipts roll back only unchanged newly acquired grants
+ok - Droid cleanup transfers to a non-Droid successor and retires aliases after worktree removal
+ok - Droid concurrent settings transactions serialize across symlinked stores

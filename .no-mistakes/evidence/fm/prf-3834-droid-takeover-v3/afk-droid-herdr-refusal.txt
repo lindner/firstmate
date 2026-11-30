@@ -1,0 +1,25 @@
+### lab home: fm-lab (disposable); afk posture entered
+enter rc=0
+$ FM_DAEMON_PRIMARY_HARNESS=droid FM_SUPERVISOR_BACKEND=herdr FM_AFK_STATE_PREPARED=1 bin/fm-afk-start.sh  (.afk removed first)
+afk: away-daemon escalation delivery for a droid primary on herdr is not yet live-verified; use tmux or run attended supervision
+rc=1
+### control: same entry, claude primary on herdr (passes the Droid guard, stops on missing prepared state)
+afk: launcher-prepared state is missing
+rc=1
+### control: droid primary on tmux backend (passes the Droid guard)
+afk: launcher-prepared state is missing
+rc=1
+### state after refusals:
+.
+..
+.afk-contract
+### disposable lab FM_HOME; afk posture entered
+enter rc=0
+$ FM_SUPERVISION_PRIMARY_HARNESS=droid FM_SUPERVISOR_BACKEND=herdr bin/fm-afk-launch.sh start
+afk: away-daemon escalation delivery for a droid primary on herdr is not yet live-verified; use tmux or run attended supervision
+rc=1
+state: .afk-contract 
+$ FM_SUPERVISION_PRIMARY_HARNESS=droid FM_SUPERVISOR_BACKEND=herdr bin/fm-afk-launch.sh start-native
+afk: away-daemon escalation delivery for a droid primary on herdr is not yet live-verified; use tmux or run attended supervision
+rc=1
+state: .afk-contract 

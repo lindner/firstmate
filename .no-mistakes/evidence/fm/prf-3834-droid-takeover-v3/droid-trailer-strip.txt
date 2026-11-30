@@ -1,0 +1,8 @@
+# commit through Firstmate per-task commit-msg hook (install + env-file), trailers supplied:
+#   Co-authored-by: factory-droid[bot] <138933559+factory-droid[bot]@users.noreply.github.com>
+#   Co-authored-by: Pat Doe <pat@factory.ai>   (human; must survive)
+# resulting commit object message:
+fix: droid change
+
+Co-authored-by: Pat Doe <pat@factory.ai>
+

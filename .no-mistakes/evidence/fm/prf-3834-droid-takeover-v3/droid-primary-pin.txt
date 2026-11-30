@@ -1,0 +1,9 @@
+$ FM_SUPERVISION_ACTOR=branch FM_SUPERVISION_PRIMARY_HARNESS=droid bin/fm-harness.sh
+droid
+rc=0
+$ (base 37c0007e) same command
+error: FM_SUPERVISION_PRIMARY_HARNESS='droid' names no known harness; refusing to resolve the supervision branch's harness
+rc=2
+$ adversarial: FM_SUPERVISION_PRIMARY_HARNESS=droidx
+error: FM_SUPERVISION_PRIMARY_HARNESS='droidx' names no known harness; refusing to resolve the supervision branch's harness
+rc=2

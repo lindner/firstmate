@@ -1,0 +1,10 @@
+# Parent shell (this Claude Code gate session): CLAUDECODE=1
+# Env of Droid workers launched by bin/fm-spawn.sh in the live labs (ps eww), marker vars only:
+pid 42480: 
+  CLAUDECODE: absent
+pid 44708: droid --settings /private/var/folders/zc/f0tdpk1d3419h4xllxcblwkc0000gn/T/fm-droid-primary-live.pdLY32/fleet/state/droid-live-pin.droid-settings.json --auto hig
+FM_TASK_ID=droid-live-pin
+  CLAUDECODE: absent
+# rescan (scout pid 42480 had exited after relaunch; earlier scan showed FM_TASK_ID=droid-recovery-27410 with no CLAUDECODE)
+pid 44708 FM_TASK_ID=droid-live-pin: CLAUDECODE absent
+pid 51178 FM_TASK_ID=droid-recovery-27410: CLAUDECODE absent
